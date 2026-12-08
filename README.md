@@ -13,6 +13,6 @@ the GitHub API with the `ANDRAAX_DEPLOY_TOKEN` secret), which builds nomikos-ui 
 GitHub Pages. Pushing here, or running the workflow by hand, does the same:
 
 ```bash
-gh workflow run deploy.yml -R matthewhanson/andraax.vroomfogle.com          # nomikos-ui main
-gh workflow run deploy.yml -R matthewhanson/andraax.vroomfogle.com -f ref=<sha>
+gh workflow run deploy.yml -R matthewhanson/ask-andraax          # nomikos-ui main
+gh workflow run deploy.yml -R matthewhanson/ask-andraax -f ref=<sha>
 ```
